@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, ich bin Besnik
 
-<!--
-**besno0905/besno0905** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gründer & Geschäftsführer von **[MAIE – Make AI Easy](https://makeaieasy.de)**. Ich baue KI-Systeme, die Unternehmen echte Arbeit abnehmen: im Live-Betrieb, DSGVO-konform und auf den Kunden zugeschnitten.
 
-Here are some ideas to get you started:
+### Was ich baue
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Voice Agents & Kundenkommunikation:** Telefon, WhatsApp und E-Mail komplett automatisiert, inklusive Dialogdesign und eigener Webplattform für das Team (live im Gesundheitswesen bei einer Praxisgruppe mit drei Standorten)
+- **CRM & Lead-Management:** Mitentwicklung von [leadmode.com](https://leadmode.com)
+- **Dokumenten-Automatisierung:** KI-gestütztes Belege- und Freigabeportal, live bei einem Weinhandel (KI prüft, Mensch gibt frei, System legt ab)
+- **Agentic OS / CEO-Assistent:** Dashboard, in dem KI-Agenten die Arbeitsbereiche eines Unternehmens steuern und jeder Schritt nachvollziehbar bleibt
+- **Individuelle Automatisierungen:** Workflows zwischen E-Mail, CRM, Datenbank und KI
+
+### Stack
+
+`TypeScript` · `Python` · `n8n` · `Supabase` · `ElevenLabs` · `Twilio` · `AWS Bedrock` · `Azure OpenAI` · `RAG / Pinecone` · `MCP` · `Claude Code`
+
+### Kontakt
+
+[makeaieasy.de](https://makeaieasy.de) · [LinkedIn](https://www.linkedin.com/in/besnik-zeka-5b6382281/)
+
+> Kundenprojekte liegen in privaten Repositories. Demos gibt es gerne auf Anfrage.
