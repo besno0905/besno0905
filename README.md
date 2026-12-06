@@ -10,6 +10,12 @@ Gründer & Geschäftsführer von **[MAIE – Make AI Easy](https://makeaieasy.de
 - **Agentic OS / CEO-Assistent:** Dashboard, in dem KI-Agenten die Arbeitsbereiche eines Unternehmens steuern und jeder Schritt nachvollziehbar bleibt
 - **Individuelle Automatisierungen:** Workflows zwischen E-Mail, CRM, Datenbank und KI
 
+### Open Source
+
+- **[n8n-templates-mittelstand](https://github.com/besno0905/n8n-templates-mittelstand):** 6 importierbare n8n-Workflows (E-Mail zu CRM, Belegerfassung mit GPT-4o, Lead-Scoring, Bewertungs-Alerts, Tagesreport)
+- **[voice-agent-starter](https://github.com/besno0905/voice-agent-starter):** Starter Kit für KI-Telefonassistenten mit VAPI und n8n (Terminbuchung, Lead-Erfassung, Weiterleitung)
+- **[belegflow-demo](https://github.com/besno0905/belegflow-demo):** Demo der KI-Belegerfassung für Speditionen (GPT-4o Vision, Qdrant-Matching, Review-Queue)
+
 ### Stack
 
 `TypeScript` · `Python` · `n8n` · `Supabase` · `ElevenLabs` · `Twilio` · `AWS Bedrock` · `Azure OpenAI` · `RAG / Pinecone` · `MCP` · `Claude Code`
